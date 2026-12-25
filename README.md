@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="exhibits/homepage.gif" width="640" alt="Alb4don in gold 3D letters turning above a red and white chequered floor">
-
 <img src="exhibits/sentence.gif" width="640" alt="Machines do not rebel; they process documents, and, somewhere between the algorithm and the ancien régime, we become prisoners of our own obedience.">
 
 </div>
