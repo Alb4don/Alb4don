@@ -4,15 +4,20 @@
 
 </div>
 
-**Research interests**
+<div align="center">
+
+  **Research interests**
 
 Graph theory, geometry, differential geometry and cybersecurity.
 
 ## Exhibits
 
-Each picture is computed from the idea behind the program. Select one to open its repository.
-
 <table>
+<tr>
+<td colspan="2" align="center">
+<a href="https://github.com/Alb4don/APKVulnerabilityAnalyzer"><img src="exhibits/apkanalyzer.gif" width="440" alt="Animated picture for APK Vulnerability Analyzer: an app package pulled apart into five layers while a yellow frame scans them"></a><br>
+<b><a href="https://github.com/Alb4don/APKVulnerabilityAnalyzer">APK Vulnerability Analyzer</a></b><br>
+Local security analyzer for Android APKs
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Alb4don/ArcaneV"><img src="exhibits/arcanev.gif" width="100%" alt="Animated picture for ArcaneV"></a><br>
