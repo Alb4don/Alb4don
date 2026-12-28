@@ -9,6 +9,7 @@
   **Research interests**
 
 Graph theory, geometry, differential geometry and cybersecurity.
+</div>
 
 ## Exhibits
 
